@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <title>Cafe Sunrise · Menu</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="menu-card">
+
+    <!-- ===== PAGE 1: COVER IMAGE ===== -->
+    <div class="page-cover" id="pageCover">
+        <div class="cover-image-wrapper">
+            <img 
+                src="img.jpeg" 
+                alt="Cafe Sunrise First Page"
+                id="firstPageImage"
+            />
+        </div>
+    </div>
+
+    <!-- ===== PAGE 2: CATEGORY BUTTONS ===== -->
+    <div class="page-categories" id="pageCategories">
+        <h2>
+            <img src="logo1.png" alt="Sunrise Logo" class="header-logo">
+            OUR MENU
+        </h2>
+        <div class="category-grid">
+    
+            <button class="cat-btn" data-category="tandoori">
+                <img src="tandoori.jpg" alt="Tandoori" class="btn-img">
+                <span class="btn-label"> Tandoori / Kabab / Tikka</span>
+            </button>
+            
+            <button class="cat-btn" data-category="chicken">
+                <img src="chicken_dishes.jpg" alt="Chicken" class="btn-img">
+                <span class="btn-label"> Chicken Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="mutton">
+                <img src="mutton_dieshes.jpg" alt="Mutton" class="btn-img">
+                <span class="btn-label"> Mutton Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="vegetables">
+                <img src="vegetable.jpg" alt="Veg" class="btn-img">
+                <span class="btn-label"> Vegetables</span>
+            </button>
+            
+            <button class="cat-btn" data-category="paneer">
+                <img src="paneer.jpg" alt="Paneer" class="btn-img">
+                <span class="btn-label"> Paneer Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="brain">
+                <img src="brain.jpg" alt="Brain" class="btn-img">
+                <span class="btn-label"> Brain Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="egg">
+                <img src="egg_dishes.jpg" alt="Egg" class="btn-img">
+                <span class="btn-label"> Egg Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="prawns">
+                <img src="prawns_dieshes.jpg" alt="Prawns" class="btn-img">
+                <span class="btn-label"> Prawns Dishes</span>
+            </button>
+            
+            <button class="cat-btn" data-category="biryani">
+                <img src="biryani.jpg" alt="Biryani" class="btn-img">
+                <span class="btn-label"> Biryani / Pulao / Rice</span>
+            </button>
+            
+            <button class="cat-btn" data-category="roti">
+                <img src="roti.jpg" alt="Roti" class="btn-img">
+                <span class="btn-label"> Roti / Naan / Paratha</span>
+            </button>
+            
+            <button class="cat-btn" data-category="kabsa">
+                <img src="chi_kabsa.jpg" alt="Kabsa" class="btn-img">
+                <span class="btn-label"> Chi. Kabsa Rice</span>
+            </button>
+            
+            <button class="cat-btn" data-category="tea">
+                <img src="tea.jpg" alt="Tea" class="btn-img">
+                <span class="btn-label"> Tea / Coffee / Milk</span>
+            </button>
+            
+            <button class="cat-btn" data-category="soup">
+                <img src="soup.jpg" alt="Soup" class="btn-img">
+                <span class="btn-label"> Chinese Soup</span>
+            </button>
+            
+            <button class="cat-btn" data-category="starter">
+                <img src="starter.jpg" alt="Starter" class="btn-img">
+                <span class="btn-label"> Chinese Starters</span>
+            </button>
+            
+            <button class="cat-btn" data-category="friedrice">
+                <img src="fried_rice.jpg" alt="Fried Rice" class="btn-img">
+                <span class="btn-label"> Fried Rice</span>
+            </button>
+            
+            <button class="cat-btn" data-category="ricegravy">
+                <img src="ricegravy.jpg" alt="Rice Gravy" class="btn-img">
+                <span class="btn-label"> Rice with Gravy</span>
+            </button>
+            
+            <button class="cat-btn" data-category="noodles">
+                <img src="Noodles.jpg" alt="Noodles" class="btn-img">
+                <span class="btn-label"> Noodles & Chopsuey</span>
+            </button>
+            
+            <button class="cat-btn" data-category="chigravy">
+                <img src="chigravy.jpg" alt="Chi Gravy" class="btn-img">
+                <span class="btn-label"> Chi. Dishes Gravy</span>
+            </button>
+            
+            <button class="cat-btn" data-category="prawnsgravy">
+                <img src="prawnsgravy.jpg" alt="Prawns Gravy" class="btn-img">
+                <span class="btn-label"> Prawns Dishes Curry / Gravy</span>
+            </button>
+            
+            <button class="cat-btn" data-category="veggravy">
+                <img src="veggravy.jpg" alt="Veg Gravy" class="btn-img">
+                <span class="btn-label"> Veg. Gravy</span>
+            </button>
+            
+            <button class="cat-btn" data-category="snacks">
+                <img src="bun.jpg" alt="Snacks" class="btn-img">
+                <span class="btn-label"> Bread/Bun/Cake</span>
+            </button>
+            
+            <button class="cat-btn" data-category="sandwich">
+                <img src="sandwitch.jpg" alt="Sandwich" class="btn-img">
+                <span class="btn-label"> Sandwich</span>
+            </button>
+            
+            <button class="cat-btn" data-category="pizza">
+                <img src="pizza.jpg" alt="Pizza" class="btn-img">
+                <span class="btn-label"> Pizza</span>
+            </button>
+            
+            <button class="cat-btn" data-category="burger">
+                <img src="burgar.jpg" alt="Burger" class="btn-img">
+                <span class="btn-label"> Burger</span>
+            </button>
+            
+            <button class="cat-btn" data-category="fries">
+                <img src="frenchfries.jpg" alt="Fries" class="btn-img">
+                <span class="btn-label"> French Fries</span>
+            </button>
+            
+            <button class="cat-btn full" data-category="dessert">
+                <img src="dessert.jpg" alt="Dessert" class="btn-img">
+                <span class="btn-label"> Dessert</span>
+            </button>
+            
+            <button class="cat-btn full" data-category="sunrise">
+                <img src="caterers.jpg" alt="Sunrise Caterers" class="btn-img">
+                <span class="btn-label"> Sunrise Caterers</span>
+            </button>
+            
+           
+        </div>
+
+        <div class="back-btn-wrap">
+            <button id="backToCoverBtn">← Back to Cover</button>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer-menu-box" id="footerMenu">
+        <button class="menu-btn" id="menuToggleBtn">📋  MENU</button>
+    </div>
+
+    <!-- ===== MENU LIST ===== -->
+    <div class="menu-list-container" id="menuList">
+        <div class="menu-section" id="dynamicMenuSection">
+            <h3 id="dynamicCategoryTitle">Category</h3>
+            <div id="dynamicMenuItems">
+            </div>
+        </div>
+        <div class="footer-note">
+            ⭐ Cafe Sunrise · all prices in ₹
+        </div>
+        <div class="close-btn-wrap">
+            <button id="closeMenuBtn">✕ Close Menu</button>
+        </div>
+    </div>
+</div>
+
+<!-- Link to external JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
